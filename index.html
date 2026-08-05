@@ -1,10 +1,15 @@
-​<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Renuka Pari — Production AI/ML Engineer</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <title>Renuka Pari — AI/ML Engineer · Computer Vision &amp; GenAI</title>
+    <meta name="description" content="AI/ML Engineer with 2+ years shipping production deep learning systems — CNN/YOLO computer vision at scale, RAG/LLM applications, and 24/7 inference on hybrid cloud and on-premise infrastructure.">
+    <meta name="author" content="Renuka Pari">
+    <meta property="og:title" content="Renuka Pari — AI/ML Engineer">
+    <meta property="og:description" content="Production computer vision and GenAI systems. 5+ live deployments, 99.2% uptime SLA, millions of events per day.">
+    <meta property="og:type" content="website">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Fira+Code:wght@400;500&amp;display=swap" rel="stylesheet">
     <style>
         :root {
             --bg-primary: #050810;
@@ -220,12 +225,22 @@
             font-weight: 400;
             color: var(--text-secondary);
             animation: fadeInUp 0.8s ease-out 0.25s backwards;
-            margin-bottom: 1.5rem;
+            margin-bottom: 0.5rem;
             font-family: 'Fira Code', monospace;
         }
         .hero-role span {
             color: var(--accent-cyan);
             font-weight: 600;
+        }
+
+        .hero-tagline {
+            font-family: 'Fira Code', monospace;
+            font-size: clamp(0.72rem, 2vw, 0.85rem);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease-out 0.32s backwards;
         }
 
         .hero-desc {
@@ -452,6 +467,16 @@
             letter-spacing: 0.5px;
         }
         .experience-card h4:first-child { margin-top: 0; }
+        .exp-period {
+            display: inline-block;
+            margin-left: 0.5rem;
+            font-family: 'Fira Code', monospace;
+            font-size: 0.72rem;
+            font-weight: 400;
+            color: var(--text-muted);
+            letter-spacing: 0;
+            text-transform: none;
+        }
         .experience-card ul { list-style: none; padding: 0; }
         .experience-card li {
             color: var(--text-secondary);
@@ -663,6 +688,23 @@
         }
         .fade-in.visible { opacity: 1; transform: translateY(0); }
 
+        /* ─── Reduced motion ─── */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+            .fade-in { opacity: 1; transform: none; }
+        }
+
+        /* ─── Focus visibility ─── */
+        a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+            outline: 2px solid var(--accent-cyan);
+            outline-offset: 3px;
+        }
+
         /* ─── Responsive ─── */
         @media(max-width: 900px) {
             .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
@@ -700,7 +742,7 @@
             <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     </div>
 </nav>
 
@@ -712,22 +754,27 @@
             Available for new opportunities
         </div>
         <h1 class="hero-name">Renuka Pari</h1>
-        <p class="hero-role"><span>Production AI/ML Engineer</span></p>
+        <p class="hero-role"><span>AI/ML Engineer</span></p>
+        <p class="hero-tagline">Deep Learning &amp; Computer Vision · GenAI / LLM Applications</p>
         <p class="hero-desc">
-            Production AI/ML Engineer with 1.5+ years of hands-on experience architecting and deploying production-scale computer vision systems for national infrastructure and enterprise retail. Focused on end-to-end ML pipelines, real-time inference optimization, and reliable production deployment.
+            AI/ML Engineer with 2+ years shipping production machine learning systems end to end — model training, deep learning pipelines, real-time inference and 24/7 deployment on hybrid cloud / on-premise infrastructure. Recently extended into generative AI, building a retrieval-augmented LLM assistant with FastAPI serving, vector search and prompt engineering.
         </p>
         <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary">Get In Touch</a>
-            <a href="#contact" target="_blank" class="btn btn-secondary">View Contact ↓</a>
+            <a href="#contact" class="btn btn-primary">Get in touch</a>
+            <a href="Renuka_Pari_AIML_Engineer_Resume.pdf" download class="btn btn-secondary">Download résumé ↓</a>
         </div>
         <div class="hero-stats">
             <div class="stat-card">
-                <span class="stat-number">1.5+</span>
+                <span class="stat-number">2+</span>
                 <span class="stat-label">Years Experience</span>
             </div>
             <div class="stat-card">
                 <span class="stat-number">5+</span>
-                <span class="stat-label">Production Deployments</span>
+                <span class="stat-label">Live Deployments</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">6+</span>
+                <span class="stat-label">DL Models in Production</span>
             </div>
             <div class="stat-card">
                 <span class="stat-number">99.2%</span>
@@ -747,9 +794,9 @@
     <h2 class="section-title">Professional <span class="highlight">Summary</span></h2>
     <div class="about-grid fade-in">
         <div class="about-text">
-            <p>I'm a Production AI/ML Engineer with experience building and deploying production-scale computer vision systems for national infrastructure and enterprise retail use cases.</p>
-            <p>My work spans real-time inference, model optimization, backend APIs, sensor fusion and  and monitoring pipelines.</p>
-            <p>I focus on reliable end-to-end delivery — from model training and data quality workflows to production rollout, observability, and measurable operational outcomes.</p>
+            <p>I'm an AI/ML Engineer with 2+ years building and deploying production-scale deep learning systems — computer vision for national infrastructure and enterprise retail, and more recently generative AI for internal knowledge tooling.</p>
+            <p>My work spans real-time inference, model optimisation, backend APIs, sensor fusion, and monitoring pipelines. On the GenAI side I've built a retrieval-augmented assistant end to end: chunking and embeddings, vector search, prompt engineering, and FastAPI streaming behind a provider-agnostic LLM interface.</p>
+            <p>I focus on reliable end-to-end delivery — from model training and data quality workflows to production rollout, observability, and measurable operational outcomes. I scope problems directly with stakeholders and work independently through to deployment.</p>
         </div>
         <div class="about-highlights">
             <div class="highlight-card">
@@ -760,13 +807,24 @@
                 </div>
             </div>
             <div class="highlight-card">
+                <div class="highlight-icon">🧠</div>
+                <div>
+                    <h4>GenAI &amp; RAG</h4>
+                    <p>LLM APIs, embeddings and vector search, prompt engineering, grounded retrieval with source references</p>
+                </div>
+            </div>
+            <div class="highlight-card">
                 <div class="highlight-icon">☸️</div>
                 <div>
-                     <h4>Sensors & Fusion</h4>
-                    <p>RTSP/IP cameras, LiDAR, IMU/GPS integration, and time-series analytics at scale</p>
+                    <h4>Deployment &amp; MLOps</h4>
+                    <p>Docker, MicroK8s with GPU scheduling, auto-healing pods, Prometheus monitoring and alerting</p>
                 </div>
-            
-                    
+            </div>
+            <div class="highlight-card">
+                <div class="highlight-icon">📡</div>
+                <div>
+                    <h4>Sensors &amp; Fusion</h4>
+                    <p>RTSP/IP cameras, LiDAR, IMU/GPS integration, and time-series analytics at scale</p>
                 </div>
             </div>
         </div>
@@ -779,19 +837,51 @@
     <h2 class="section-title">Core <span class="highlight">Skills</span></h2>
     <div class="skills-grid">
         <div class="skill-category fade-in">
-            <h3>⚡ ML & Computer Vision</h3>
+            <h3>⚡ ML &amp; Deep Learning</h3>
             <div class="skill-tags">
-                <span class="skill-tag">YOLO v8</span>
-                <span class="skill-tag">YOLO v11m</span>
+                <span class="skill-tag">PyTorch</span>
                 <span class="skill-tag">CNNs</span>
                 <span class="skill-tag">ResNet</span>
-                <span class="skill-tag">Multi-Object Tracking</span>
-                <span class="skill-tag">Face Re-ID</span>
-                <span class="skill-tag">Real-Time Inference</span>
+                <span class="skill-tag">YOLO v8</span>
+                <span class="skill-tag">YOLO v11m</span>
+                <span class="skill-tag">Transfer Learning</span>
+                <span class="skill-tag">Hyperparameter Tuning</span>
+                <span class="skill-tag">Model Evaluation</span>
+                <span class="skill-tag">scikit-learn</span>
             </div>
         </div>
         <div class="skill-category fade-in">
-            <h3>🐍 Backend & APIs</h3>
+            <h3>🧠 GenAI &amp; LLMs</h3>
+            <div class="skill-tags">
+                <span class="skill-tag">RAG</span>
+                <span class="skill-tag">OpenAI API</span>
+                <span class="skill-tag">Google Gemini</span>
+                <span class="skill-tag">LangChain</span>
+                <span class="skill-tag">Hugging Face Transformers</span>
+                <span class="skill-tag">FAISS</span>
+                <span class="skill-tag">ChromaDB</span>
+                <span class="skill-tag">Embeddings &amp; Vector Search</span>
+                <span class="skill-tag">Prompt Engineering</span>
+                <span class="skill-tag">Chunking Strategies</span>
+                <span class="skill-tag">Conversational Memory</span>
+                <span class="skill-tag">Structured JSON Output</span>
+                <span class="skill-tag">Response Streaming</span>
+            </div>
+        </div>
+        <div class="skill-category fade-in">
+            <h3>👁️ Computer Vision</h3>
+            <div class="skill-tags">
+                <span class="skill-tag">OpenCV</span>
+                <span class="skill-tag">Real-Time Inference</span>
+                <span class="skill-tag">Multi-Object Tracking</span>
+                <span class="skill-tag">Face Re-ID</span>
+                <span class="skill-tag">Demographics Analysis</span>
+                <span class="skill-tag">Behavioural Analysis</span>
+                <span class="skill-tag">Gaussian Splatting</span>
+            </div>
+        </div>
+        <div class="skill-category fade-in">
+            <h3>🐍 Backend &amp; APIs</h3>
             <div class="skill-tags">
                 <span class="skill-tag">Python</span>
                 <span class="skill-tag">Flask</span>
@@ -803,7 +893,7 @@
             </div>
         </div>
         <div class="skill-category fade-in">
-            <h3>📡 Sensors & Fusion</h3>
+            <h3>📡 Sensors &amp; Fusion</h3>
             <div class="skill-tags">
                 <span class="skill-tag">RTSP/IP Cameras</span>
                 <span class="skill-tag">Camera Calibration</span>
@@ -813,7 +903,7 @@
             </div>
         </div>
         <div class="skill-category fade-in">
-            <h3>🗄️ Data & Databases</h3>
+            <h3>🗄️ Data &amp; Databases</h3>
             <div class="skill-tags">
                 <span class="skill-tag">PostgreSQL</span>
                 <span class="skill-tag">TimescaleDB</span>
@@ -821,7 +911,19 @@
                 <span class="skill-tag">SQLAlchemy</span>
                 <span class="skill-tag">Time-Series Analytics</span>
             </div>
-       
+        </div>
+        <div class="skill-category fade-in">
+            <h3>☸️ Deployment &amp; MLOps</h3>
+            <div class="skill-tags">
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">MicroK8s</span>
+                <span class="skill-tag">Kubernetes</span>
+                <span class="skill-tag">GPU Scheduling</span>
+                <span class="skill-tag">CronJob Workload Scaling</span>
+                <span class="skill-tag">Auto-Healing Pods</span>
+                <span class="skill-tag">Prometheus</span>
+                <span class="skill-tag">Monitoring &amp; Alerting</span>
+            </div>
         </div>
     </div>
 </section>
@@ -837,40 +939,62 @@
             <p class="experience-company">Navajna Technology Private Limited</p>
             <p class="experience-location">📍 Hyderabad, India</p>
             <div class="experience-card">
-                <h4>Retail AI Video Analytics Platform</h4>
+                <h4>GenAI / LLM Chatbot — Internal Knowledge Assistant <span class="exp-period">Apr 2026 — Present</span></h4>
                 <ul>
-                    <li>Designed and deployed a real-time multi-model inference system processing 24/7 camera feeds across 5+ retail stores.</li>
-                    <li>Built 6+ detection and recognition models for person tracking, entry-exit counting, face re-identification, demographic recognition, and fire detection.</li>
-                    <li>Architected a hybrid cloud-on-premise setup with GPU-accelerated inference, cloud REST APIs, and dashboard integration.</li>
-                    <li>Deployed a MicroK8s cluster with intelligent GPU scheduling, CronJob workload scaling, and auto-healing pod management.</li>
-                    <li>Built monitoring workflows with Prometheus alerts, email notifications, log-streaming APIs, and debugging dashboards.</li>
+                    <li>Built a retrieval-augmented (RAG) chatbot over internal engineering and deployment documentation so the team could query runbooks in natural language instead of searching files manually; owned it end to end, from stakeholder scoping to deployment.</li>
+                    <li>Implemented the retrieval layer in Python — document parsing, recursive chunking with overlap, sentence-transformer embeddings, and top-k similarity search over a FAISS / ChromaDB vector store.</li>
+                    <li>Grounded answers in retrieved context with source references to reduce hallucination, and evaluated output against a hand-built question set.</li>
+                    <li>Served the assistant through a FastAPI backend with token streaming, multi-turn conversation memory persisted in PostgreSQL, and a lightweight chat UI.</li>
+                    <li>Integrated OpenAI and Gemini APIs behind a single provider-agnostic interface; applied system prompts, few-shot examples, temperature control, and enforced JSON output.</li>
+                    <li>Containerised and deployed the service onto the existing MicroK8s cluster, with architecture and failure modes documented for the team.</li>
                 </ul>
-                <h4>NHAI Road Defect Detection System</h4>
+                <h4>Retail AI Video Analytics Platform <span class="exp-period">2024 — Present</span></h4>
+                <ul>
+                    <li>Designed and deployed a real-time multi-model inference system processing 24/7 camera feeds across 5+ retail stores, sustaining a 99.2% uptime SLA at millions of events per day.</li>
+                    <li>Trained and shipped 6+ deep learning detection and recognition models for person tracking, entry–exit counting, face re-identification, demographics, and fire detection.</li>
+                    <li>Architected a hybrid cloud–on-premise pipeline with GPU-accelerated inference at sub-100 ms latency, exposed via cloud REST APIs with a React dashboard.</li>
+                    <li>Deployed a MicroK8s cluster with intelligent GPU scheduling, CronJob workload scaling, and auto-healing pod management.</li>
+                    <li>Built the full observability layer — Prometheus alerts, email notifications, log-streaming APIs, and debugging dashboards — and continuously monitored model accuracy and system performance.</li>
+                </ul>
+                <h4>NHAI Road Defect Detection System <span class="exp-period">2024 — 2025</span></h4>
                 <ul>
                     <li>Contributed to a national road infrastructure monitoring system using 2 cameras, 2 LiDAR units, and IMU/GPS-equipped survey vehicles.</li>
                     <li>Coordinated annotation teams, defined labeling guidelines, and carried out QA for 50K+ training samples.</li>
-                    <li>Trained YOLO-based road defect detectors with hyperparameter sweeps and integrated LiDAR for dimension estimation.</li>
+                    <li>Trained YOLO-based road defect detectors with systematic hyperparameter sweeps, reaching 92% mAP, and fused LiDAR for defect dimension estimation.</li>
                     <li>Used IMU/GPS data for road geometry classification and structured outputs into TimescaleDB for analytics and reporting.</li>
                 </ul>
-                <h4>Automated Liquor Factory Defect Detection System</h4>
+                <h4>Automated Liquor Factory Defect Detection System <span class="exp-period">2024 — 2025</span></h4>
                 <ul>
-                    <li>Built an end-to-end OpenCV pipeline to detect bottle, cap, label, and liquid adulteration defects on high-speed conveyor lines.</li>
-                    <li>Used synthetic video data generation to reduce early-stage data collection overhead.</li>
-                    <li>Engineered low-latency streaming with TimescaleDB analytics and a WebSocket-powered live YOLO dashboard.</li>
+                    <li>Built an end-to-end parallel OpenCV pipeline to detect bottle, cap, label, and liquid adulteration defects on high-speed conveyor lines.</li>
+                    <li>Removed early-stage data collection cost through zero-cost synthetic video generation.</li>
+                    <li>Engineered low-latency streaming with TimescaleDB analytics and a WebSocket-powered live inference dashboard.</li>
+                    <li>Took the system from POC through to full production on live factory data.</li>
                 </ul>
-                <h4>2D-to-3D Object Reconstruction System</h4>
+                <h4>2D-to-3D Object Reconstruction System <span class="exp-period">2024 — 2025</span></h4>
                 <ul>
-                    <li>Developed a full-stack pipeline using Gaussian Splatting to convert 360° 2D media into interactive 3D models.</li>
+                    <li>Developed a full-stack pipeline using Gaussian Splatting to convert 360° images and video into interactive 3D models.</li>
                     <li>Built a Python backend for ingesting images, videos, and ZIP files, and supported interactive client-side exploration.</li>
                 </ul>
-                <h4>Oman Auditorium Behavioral Analysis System</h4>
+                <h4>Oman Auditorium Behavioural Analysis System <span class="exp-period">2024 — 2025</span></h4>
                 <ul>
-                    <li>Designed an attendance and behavior analysis pipeline using face re-identification mapped to registration records.</li>
-                    <li>Tracked head position and mouth-state intervals for distraction and boredom analysis, while migrating heavy tensor workloads from CPU to GPU.</li>
+                    <li>Designed an attendance and behaviour analysis pipeline using face re-identification mapped to registration records.</li>
+                    <li>Tracked head position and mouth-state intervals for distraction and boredom analysis.</li>
+                    <li>Migrated tensor computation from CPU to GPU, cutting memory footprint and model initialisation time significantly.</li>
                 </ul>
                 <div class="exp-tags">
+                    <span class="exp-tag">PyTorch</span>
                     <span class="exp-tag">YOLO</span>
-                    <span class="exp-tag">LiDAR</span><span class="exp-tag">TimescaleDB</span>
+                    <span class="exp-tag">OpenCV</span>
+                    <span class="exp-tag">RAG</span>
+                    <span class="exp-tag">FastAPI</span>
+                    <span class="exp-tag">FAISS</span>
+                    <span class="exp-tag">LangChain</span>
+                    <span class="exp-tag">MicroK8s</span>
+                    <span class="exp-tag">Docker</span>
+                    <span class="exp-tag">Prometheus</span>
+                    <span class="exp-tag">LiDAR</span>
+                    <span class="exp-tag">TimescaleDB</span>
+                    <span class="exp-tag">PostgreSQL</span>
                 </div>
             </div>
         </div>
@@ -884,9 +1008,24 @@
     <div class="projects-grid">
         <div class="project-card fade-in">
             <div class="project-inner">
+                <div class="project-icon">🧠</div>
+                <h3 class="project-title">RAG Knowledge Assistant</h3>
+                <p class="project-desc">Retrieval-augmented LLM chatbot over internal engineering and deployment docs. Recursive chunking and sentence-transformer embeddings feed top-k vector search; answers are grounded in retrieved context with source references. Served via FastAPI with token streaming and multi-turn memory in PostgreSQL.</p>
+                <div class="project-tech">
+                    <span class="tech-badge">RAG</span>
+                    <span class="tech-badge">FAISS</span>
+                    <span class="tech-badge">ChromaDB</span>
+                    <span class="tech-badge">LangChain</span>
+                    <span class="tech-badge">FastAPI</span>
+                    <span class="tech-badge">OpenAI / Gemini</span>
+                </div>
+            </div>
+        </div>
+        <div class="project-card fade-in">
+            <div class="project-inner">
                 <div class="project-icon">🏪</div>
                 <h3 class="project-title">Retail AI Video Analytics</h3>
-                <p class="project-desc">Production multi-model inference system for retail camera feeds with person tracking, counting, face re-identification, demographic recognition, and fire detection.</p>
+                <p class="project-desc">Production multi-model inference system across 5+ stores — person tracking, entry–exit counting, face re-identification, demographics, and fire detection. Sub-100 ms GPU inference at millions of events per day, holding a 99.2% uptime SLA.</p>
                 <div class="project-tech">
                     <span class="tech-badge">YOLO</span>
                     <span class="tech-badge">MicroK8s</span>
@@ -900,7 +1039,7 @@
             <div class="project-inner">
                 <div class="project-icon">🛣️</div>
                 <h3 class="project-title">NHAI Road Defect Detection</h3>
-                <p class="project-desc">Large-scale road infrastructure monitoring pipeline combining cameras, LiDAR, and IMU/GPS for defect detection, dimension estimation, and road geometry analysis.</p>
+                <p class="project-desc">National road monitoring pipeline built on mobile survey vehicles (2 cameras + 2 LiDAR + IMU/GPS). YOLO defect detectors reached 92% mAP over 50K+ QA'd samples, with LiDAR-based dimension estimation and IMU/GPS road geometry classification.</p>
                 <div class="project-tech">
                     <span class="tech-badge">YOLO</span>
                     <span class="tech-badge">LiDAR</span>
@@ -913,12 +1052,13 @@
             <div class="project-inner">
                 <div class="project-icon">🍾</div>
                 <h3 class="project-title">Liquor Factory Defect Detection</h3>
-                <p class="project-desc">Parallel OpenCV inspection pipeline for conveyor-belt bottle defect detection with synthetic data generation and real-time dashboarding.</p>
+                <p class="project-desc">Parallel OpenCV inspection pipeline detecting bottle, cap, label, and liquid adulteration defects on high-speed conveyor belts. Zero-cost synthetic video generation removed early data collection overhead; taken from POC to full production on live factory data.</p>
                 <div class="project-tech">
                     <span class="tech-badge">OpenCV</span>
                     <span class="tech-badge">YOLO</span>
                     <span class="tech-badge">WebSockets</span>
-                    <span class="tech-badge">Streaming</span>
+                    <span class="tech-badge">TimescaleDB</span>
+                    <span class="tech-badge">Synthetic Data</span>
                 </div>
             </div>
         </div>
@@ -926,10 +1066,11 @@
             <div class="project-inner">
                 <div class="project-icon">🧊</div>
                 <h3 class="project-title">2D-to-3D Reconstruction</h3>
-                <p class="project-desc">Gaussian Splatting-based pipeline transforming 360° media into interactive 3D models through a robust Python backend and client-facing experience.</p>
+                <p class="project-desc">Gaussian Splatting pipeline transforming 360° images and video into interactive 3D models, with a Python backend ingesting images, video, and ZIP archives for client-side exploration.</p>
                 <div class="project-tech">
                     <span class="tech-badge">Python</span>
                     <span class="tech-badge">Gaussian Splatting</span>
+                    <span class="tech-badge">GPU Optimisation</span>
                     <span class="tech-badge">3D Vision</span>
                 </div>
             </div>
@@ -938,7 +1079,7 @@
             <div class="project-inner">
                 <div class="project-icon">🎓</div>
                 <h3 class="project-title">Auditorium Behavioral Analysis</h3>
-                <p class="project-desc">Face re-identification and attention-analysis system for automated attendance, distraction tracking, and boredom estimation.</p>
+                <p class="project-desc">Face re-identification mapped to registration records for automated attendance, plus head-position and mouth-state tracking for distraction and boredom analysis. Tensor computation migrated CPU→GPU, cutting memory footprint and model init time.</p>
                 <div class="project-tech">
                     <span class="tech-badge">Face Re-ID</span>
                     <span class="tech-badge">GPU Optimization</span>
@@ -959,10 +1100,22 @@
             <div>
                 <h3 class="education-degree">Bachelor of Science in Computer Science</h3>
                 <p class="education-school">Siddhartha College, Vijayawada, AP, India</p>
-                <p class="education-details">2020 — 2023 · CGPA: 7.89 / 10</p>
+                <p class="education-details">2020 — 2023 · CGPA: 7.89 / 10 · 15 years full-time education</p>
             </div>
         </div>
     </div>
+
+    <!-- The .sub-heading / .certifications-grid / .cert-card styles were already in your CSS
+         but unused. Uncomment and fill in real certifications when you have them. -->
+    <!--
+    <h3 class="sub-heading">Certifications</h3>
+    <div class="certifications-grid">
+        <div class="cert-card fade-in">
+            <div class="cert-title">Certification name</div>
+            <div class="cert-issuer">Issuer · Year</div>
+        </div>
+    </div>
+    -->
 </section>
 
 <!-- Contact -->
@@ -979,11 +1132,11 @@
                         <div class="contact-detail-value">parirenuka09@gmail.com</div>
                     </div>
                 </a>
-                <a class="contact-item" href="tel:+91-9391474117">
+                <a class="contact-item" href="tel:+919381464117">
                     <div class="contact-icon">📞</div>
                     <div>
                         <div class="contact-detail-title">Phone</div>
-                        <div class="contact-detail-value">+91 9391474117</div>
+                        <div class="contact-detail-value">+91 93814 64117</div>
                     </div>
                 </a>
                 <a class="contact-item" href="https://linkedin.com/in/renuka-pari-5401822a2" target="_blank" rel="noopener noreferrer">
@@ -1000,6 +1153,20 @@
                         <div class="contact-detail-value">github.com/Renuka09-09</div>
                     </div>
                 </a>
+                <a class="contact-item" href="Renuka_Pari_AIML_Engineer_Resume.pdf" download>
+                    <div class="contact-icon">📄</div>
+                    <div>
+                        <div class="contact-detail-title">Résumé</div>
+                        <div class="contact-detail-value">Download PDF</div>
+                    </div>
+                </a>
+                <div class="contact-item" style="cursor:default;">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <div class="contact-detail-title">Location</div>
+                        <div class="contact-detail-value">Hyderabad, India</div>
+                    </div>
+                </div>
             </div>
             <div class="social-links">
                 <a class="social-link" href="https://linkedin.com/in/renuka-pari-5401822a2" target="_blank" rel="noopener noreferrer">in</a>
@@ -1010,15 +1177,15 @@
         <div class="contact-form-wrap">
             <div class="form-group">
                 <label>Profile Snapshot</label>
-                <input type="text" value="Production AI/ML Engineer · Computer Vision · Real-Time Inference" readonly>
+                <input type="text" value="AI/ML Engineer · Deep Learning &amp; Computer Vision · GenAI / LLM" readonly>
             </div>
             <div class="form-group">
                 <label>Current Role</label>
-                <input type="text" value="AI/ML Engineer at Navajna Technology Private Limited" readonly>
+                <input type="text" value="AI/ML Engineer at Navajna Technology Pvt. Ltd. · Apr 2024 — Present" readonly>
             </div>
             <div class="form-group">
                 <label>Highlights</label>
-                <textarea readonly>1.5+ years of experience building production-scale AI systems, retail video analytics, NHAI road defect detection, factory defect inspection, Gaussian Splatting pipelines, and GPU-optimized computer vision deployments.</textarea>
+                <textarea readonly>2+ years building production-scale AI systems: a RAG/LLM knowledge assistant, retail video analytics at 99.2% uptime and millions of events per day, NHAI road defect detection at 92% mAP, factory defect inspection, Gaussian Splatting pipelines, and GPU-optimised computer vision deployments on MicroK8s.</textarea>
             </div>
             <a href="https://linkedin.com/in/renuka-pari-5401822a2" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Connect on LinkedIn</a>
         </div>
@@ -1026,7 +1193,7 @@
 </section>
 <!-- Footer -->
 <footer>
-    <p>© 2026 <span>Renuka Pari</span> · Production AI/ML Engineer</p>
+    <p>© 2026 <span>Renuka Pari</span> · AI/ML Engineer · Computer Vision &amp; GenAI</p>
     <p style="margin-top:0.5rem;">📍 Hyderabad, India · <span>github.com/Renuka09-09</span></p>
 </footer>
 
@@ -1068,10 +1235,10 @@
     // Mobile menu
     const mobileBtn = document.getElementById('mobileMenuBtn');
     const navLinks = document.querySelector('.nav-links');
-    mobileBtn.addEventListener('click', () => {
-        const open = navLinks.style.display === 'flex';
-        navLinks.style.display = open ? 'none' : 'flex';
-        if (!open) {
+    const setMenu = open => {
+        navLinks.style.display = open ? 'flex' : '';
+        mobileBtn.setAttribute('aria-expanded', String(open));
+        if (open) {
             Object.assign(navLinks.style, {
                 position:'absolute', top:'100%', left:'0', right:'0',
                 flexDirection:'column', background:'rgba(5,8,16,0.98)',
@@ -1079,7 +1246,13 @@
                 borderTop:'1px solid rgba(255,255,255,0.07)'
             });
         }
+    };
+    mobileBtn.addEventListener('click', () => {
+        setMenu(navLinks.style.display !== 'flex');
     });
+    // close the menu after tapping a link, and reset it when returning to desktop width
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    window.addEventListener('resize', () => { if (window.innerWidth > 768) setMenu(false); });
 </script>
 
 </body>
